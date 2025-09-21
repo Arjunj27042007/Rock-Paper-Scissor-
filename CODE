@@ -1,0 +1,30 @@
+#This is a simple code for Rock Paper Scissor Game programmed by me using python.
+
+import random
+choices = ("r", "p", "s")
+emoji = {"r": "🪨", "p": "📰", "s": "✂"}
+while True:
+    computer_choice = random.choice(choices)
+    print("")
+    user_choice = input("Enter your choice : ").lower()
+    if user_choice not in choices:
+        print("Type r / p / s buddy!!!")
+    else:
+        print(" ")
+        print(f"You chose {emoji[user_choice]}")
+        print(f"Computer_chose {emoji[computer_choice]}")
+
+        if user_choice == computer_choice:
+            print("It's a Tie , brother!!!")
+
+        elif (user_choice == "r" and computer_choice == "s") or (user_choice == "p" and computer_choice == "s") or (user_choice == "s" and computer_choice == "p"):
+            print("You won , buddy!!!")
+            print("Congratzzz!!!")
+        else:
+            print("Computer won , buddy!!")
+            print("Try again...")
+
+        permission = input("Wanna play again!!!   ( y / n ) : ").lower()
+        if permission == "n":
+            print("Thanks for playing!!")
+            break
